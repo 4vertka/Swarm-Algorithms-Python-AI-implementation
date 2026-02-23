@@ -1,0 +1,25 @@
+[13:54:39] INFO     Main - Starting Swarm Intelligence Simulator v2.0
+[13:54:39] INFO     Main - Generating visual assets...
+[13:54:40] INFO     Main - Generated 9 assets
+[13:54:40] INFO     MainMenu - Main menu initialised
+[13:54:43] INFO     Main - Starting simulation: algo='firefly', speed=5, num_agents=30, num_targets=3
+[13:54:43] INFO     SimController - SimController started: algo=firefly, agents=30, targets=3
+[13:54:56] INFO     SimController - Simulation reset
+[13:55:03] INFO     MainMenu - Main menu initialised
+[13:55:05] INFO     Main - Starting simulation: algo='particle', speed=5, num_agents=30, num_targets=3
+[13:55:05] INFO     SimController - SimController started: algo=particle, agents=30, targets=3
+[13:55:16] INFO     SimController - Added target at (251, 381)
+[13:55:16] INFO     SimController - Added target at (294, 430)
+[13:55:16] INFO     SimController - Added target at (729, 327)
+[13:55:16] INFO     SimController - Added target at (295, 445)
+[13:55:16] INFO     SimController - Added target at (639, 504)
+[13:55:17] INFO     SimController - Added target at (83, 595)
+[13:55:17] INFO     SimController - Added target at (605, 263)
+[13:55:17] INFO     SimController - Added target at (346, 536)
+[13:55:17] INFO     SimController - Added target at (458, 367)
+[13:55:17] INFO     SimController - Added target at (536, 218)
+[13:55:18] INFO     SimController - Simulation reset
+[13:55:20] INFO     MainMenu - Main menu initialised
+[13:55:36] INFO     Main - Starting simulation: algo='firefly', speed=5, num_agents=30, num_targets=3
+[13:55:36] INFO     SimController - SimController started: algo=firefly, agents=30, targets=3
+[13:56:08] INFO     Main - Quitting application
